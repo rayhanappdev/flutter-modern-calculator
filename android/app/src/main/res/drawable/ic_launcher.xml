@@ -1,0 +1,42 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Hisab BD launcher icon: deep-green rounded square, white
+         calculator body, green display and red equals key
+         (Bangladesh flag colours). -->
+    <path
+        android:fillColor="#006A4E"
+        android:pathData="M0,24 Q0,0 24,0 L84,0 Q108,0 108,24 L108,84 Q108,108 84,108 L24,108 Q0,108 0,84 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,20 L76,20 Q82,20 82,26 L82,82 Q82,88 76,88 L32,88 Q26,88 26,82 L26,26 Q26,20 32,20 Z"/>
+    <path
+        android:fillColor="#006A4E"
+        android:pathData="M34,28 L74,28 Q76,28 76,30 L76,42 Q76,44 74,44 L34,44 Q32,44 32,42 L32,30 Q32,28 34,28 Z"/>
+    <path
+        android:fillColor="#B9CFC6"
+        android:pathData="M39,52 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/>
+    <path
+        android:fillColor="#B9CFC6"
+        android:pathData="M54,52 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/>
+    <path
+        android:fillColor="#B9CFC6"
+        android:pathData="M69,52 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/>
+    <path
+        android:fillColor="#B9CFC6"
+        android:pathData="M39,66 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/>
+    <path
+        android:fillColor="#B9CFC6"
+        android:pathData="M54,66 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/>
+    <path
+        android:fillColor="#F42A41"
+        android:pathData="M63,62 L75,62 Q77,62 77,64 L77,68 Q77,70 75,70 L63,70 Q61,70 61,68 L61,64 Q61,62 63,62 Z"/>
+    <path
+        android:fillColor="#B9CFC6"
+        android:pathData="M39,80 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/>
+    <path
+        android:fillColor="#B9CFC6"
+        android:pathData="M54,80 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/>
+</vector>
